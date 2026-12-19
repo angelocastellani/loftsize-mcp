@@ -1,0 +1,19 @@
+{
+  "name": "loftsize",
+  "version": "1.0.0",
+  "description": "Plan a DIY loft bed for your room and ceiling: headroom, clearance, checks, a 3D plan link.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@loftsize.com"
+  },
+  "homepage": "https://loftsize.com/agents",
+  "privacyPolicyUrl": "https://loftsize.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/loftsize-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "loftsize",
+    "loft-bed-plans"
+  ]
+}

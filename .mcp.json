@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "loftsize": {
+      "type": "http",
+      "url": "https://loftsize.com/mcp?src=plugin"
+    }
+  }
+}

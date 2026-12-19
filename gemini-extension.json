@@ -1,0 +1,11 @@
+{
+  "name": "loftsize",
+  "version": "1.0.0",
+  "description": "Plan a DIY loft bed for your room and ceiling: headroom, clearance, checks, a 3D plan link.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "loftsize": {
+      "httpUrl": "https://loftsize.com/mcp?src=gemini"
+    }
+  }
+}
